@@ -37,7 +37,7 @@ export const OFFICIAL_ENTRIES: RegistryEntry[] = [
     name: "bitpont",
     title: "Bitpont",
     description:
-      "Look up token contracts by network and compare swap or bridge quotes. For example, check which tokens share the USDC symbol on Arbitrum before choosing a contract. Public lookups require no wallet or API key. Keep approval enabled for actions that request signing.",
+      "Look up tokens and compare swap or bridge quotes. This server can also prepare wallet actions and submit signed transactions. Set Raycast permissions to Ask to review tool calls. Review and approve any signature separately in your wallet.",
     icon: "https://www.bitpont.com/assets/bitpont-mark.svg",
     homepage: "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
     configuration: {
